@@ -161,6 +161,8 @@ if (existsSync(memoryDir) && readdirSync(memoryDir).length > 0) {
 const run = (cmd, cmdArgs) => execFileSync(cmd, cmdArgs, { cwd: dest, stdio: 'inherit' });
 run('git', ['init', '-q', '-b', 'main']);
 run('npm', ['ci', '--no-audit', '--no-fund']);
+// Stamped values differ in length from the stand-ins, which can change how Prettier wraps a line.
+run('npm', ['run', 'format', '--silent']);
 if (verify) {
   for (const script of ['build', 'test', 'lint']) run('npm', ['run', script]);
 }
