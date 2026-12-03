@@ -1,0 +1,8 @@
+node_modules/
+dist/
+test-results/
+playwright-report/
+template/store/ads/
+template/store/screenshots/
+.DS_Store
+publisher.local.json

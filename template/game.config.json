@@ -1,0 +1,9 @@
+{
+  "slug": "game-template",
+  "name": "Game Template",
+  "bundleId": "com.comedy302.gametemplate",
+  "publisher": "302 Comedy LLC",
+  "site": "https://kaiserleib.github.io/game-template/",
+  "appleTeamId": "TEAMID0000",
+  "themeColor": "#0d0221"
+}
