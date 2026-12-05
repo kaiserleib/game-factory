@@ -158,6 +158,9 @@ if (existsSync(memoryDir) && readdirSync(memoryDir).length > 0) {
   console.log(`  seeded ${readdirSync(memoryDir).length} memory files`);
 }
 
+// The team id stays out of tracked files: game repos are public. tools/release/ios.sh reads it here.
+writeFileSync(join(dest, '.env.local'), `APPLE_TEAM_ID=${publisher.appleTeamId}\n`);
+
 const run = (cmd, cmdArgs) => execFileSync(cmd, cmdArgs, { cwd: dest, stdio: 'inherit' });
 run('git', ['init', '-q', '-b', 'main']);
 run('npm', ['ci', '--no-audit', '--no-fund']);

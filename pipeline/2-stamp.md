@@ -4,7 +4,7 @@
 node bin/new-game.mjs <slug> "<Display Name>" --brief briefs/<slug>.md
 ```
 
-It needs `publisher.local.json` in this repo (copy `publisher.example.json`): the Apple team id and the contact address for the privacy page. Those are kept out of the public factory and written into each game.
+It needs `publisher.local.json` in this repo (copy `publisher.example.json`): the Apple team id and the contact address for the privacy page. Those are kept out of the public factory. The contact address is written into the game; the team id goes only into the game's gitignored `.env.local` (`APPLE_TEAM_ID`), since game repos are public too.
 
 The script:
 

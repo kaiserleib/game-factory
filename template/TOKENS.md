@@ -14,10 +14,12 @@ Not tokens, and not replaced: `gametemplate` only ever appears inside the bundle
 `GAME_NAME.toUpperCase()` in `src/config.ts`); the Pages host in `game.config.json` → `site`,
 belongs to the publisher and is the same for every game.
 
-Two publisher values are private to the factory's owner and are stamped from the
-factory's gitignored `publisher.local.json`, not written here: the Apple team id
-(stand-in `TEAMID0000`, in `game.config.json`) and the contact address (stand-in
-`contact@example.com`, in `public/privacy.html`).
+Two publisher values are private to the factory's owner and come from the factory's
+gitignored `publisher.local.json`, not written here. The contact address (stand-in
+`contact@example.com`, in `public/privacy.html`) is stamped into the game. The Apple team
+id is in no tracked file: stamping writes it to the game's gitignored `.env.local` as
+`APPLE_TEAM_ID`, where `tools/release/ios.sh` reads it (the stand-in `TEAMID0000` appears
+only in the factory's `memories/`, which are copied outside the repo).
 
 ## `game-template`
 slug: package name, repo name, Pages path, storage key prefix, cache prefix. 12 file(s).

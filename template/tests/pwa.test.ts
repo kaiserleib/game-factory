@@ -74,6 +74,11 @@ describe('identity', () => {
     expect(cap).toContain(`backgroundColor: '${game.themeColor}'`);
     expect(game.site.endsWith(`/${game.slug}/`)).toBe(true);
   });
+
+  it('keeps the Apple team id out of the repo', () => {
+    // Game repos are public. The team id lives in .env.local (APPLE_TEAM_ID).
+    expect(Object.keys(game)).not.toContain('appleTeamId');
+  });
 });
 
 describe('PWA manifest', () => {

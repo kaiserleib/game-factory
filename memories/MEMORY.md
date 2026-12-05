@@ -4,6 +4,6 @@
 - [UI font preference](ui-font-preference.md) — keep the thin 8px monospace-look UI font from the scaffold
 - [Difficulty philosophy](difficulty-philosophy.md) — silent assists OK; under-equipped players may deserve to lose
 - [GitHub Pages deploy](github-pages-deploy.md) — public repo; push to main auto-deploys the live game
-- [Android toolchain](android-toolchain.md) — SDK is at /opt/homebrew/share/android-commandlinetools; needs JAVA_HOME=openjdk 24
+- [Android toolchain](android-toolchain.md) — SDK is at /opt/homebrew/share/android-commandlinetools; needs JAVA_HOME=openjdk@21 (Homebrew openjdk is too new)
 - [Store release](store-release.md) — 302 Comedy LLC; free base, paid later packs; user submits, Claude uploads
 - [Ad production](ad-production.md) — tools/ads capture and edit; credit offers as of Dec 2026
